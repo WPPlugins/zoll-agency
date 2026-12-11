@@ -1,0 +1,55 @@
+/* Zoll.Agency für WooCommerce: Info-Knopf „i“ und sein Text (assets/info.js). */
+.zoll-agency-info {
+	display: inline-block;
+	width: 16px;
+	height: 16px;
+	margin: 0 0 0 4px;
+	border: 1px solid #2271b1;
+	border-radius: 50%;
+	color: #2271b1;
+	background: #fff;
+	font: italic bold 11px/14px Georgia, "Times New Roman", serif;
+	text-align: center;
+	vertical-align: text-bottom;
+	cursor: help;
+	user-select: none;
+}
+.zoll-agency-info:hover,
+.zoll-agency-info:focus,
+.zoll-agency-info[aria-expanded="true"] {
+	color: #fff;
+	background: #2271b1;
+	outline: none;
+	box-shadow: 0 0 0 2px #72aee6;
+}
+.zoll-agency-info-text {
+	position: absolute;
+	z-index: 100100;
+	padding: 6px 9px;
+	border-radius: 3px;
+	color: #fff;
+	background: #1d2327;
+	font-size: 12px;
+	line-height: 1.5;
+	font-style: normal;
+	font-weight: normal;
+	white-space: normal;
+	box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+.zoll-agency-info-text[hidden] {
+	display: none;
+}
+
+/* Plugin-Prüfung 0.1.7 (F7, Bernd 02.12.2026, Fotos 07 und 216): Im Reiter „Zoll“ steht die Beschreibung immer unter dem
+   Feld, auch unter der Auswahl „Ursprungsland“ (dort stand sie rechts daneben und brach unschön um). Eine Beschriftung, die
+   in der Spalte von WooCommerce (150 px) umbricht, bleibt eng beisammen; das „i“ steht in ihrer letzten Zeile. */
+#zoll_agency_produkt p.form-field .description {
+	display: block;
+	clear: both;
+	margin: 4px 0 0;
+	padding: 0;
+}
+#zoll_agency_produkt p.form-field label {
+	line-height: 1.4;
+	padding-top: 6px;
+}
